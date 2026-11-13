@@ -8,7 +8,9 @@ Every construct of the language has its own colour: replacements and their modif
 
 ### Dialects
 
-Div lets a template change its tags with `@_DIALECT = file.dialect`. divide reads the same property, loads the dialect and highlights, checks and completes with **your** tags. The status line shows the dialect's name; if the dialect file cannot be read, the problem is reported like any other error. To build a dialect, use the [[Dialector]]; to move a template to another dialect, [[Translating Templates]].
+Div lets a template change its tags with `@_DIALECT = file.dialect`. divide highlights, checks and completes with **your** tags, and the status line shows the dialect's name.
+
+Which file that is, and what it says, is Div's business: divide asks Div to load the dialect as it does when it renders. Div finds the file with `getTplPath()` (relative to the working directory, to the template's folder, to the templates included before) and decodes it with its own `jsonDecode()`. If Div cannot find the file or cannot decode it, the `@_DIALECT` line is reported as an error. Until Div answers, or without PHP and Div, divide guesses the file only to colour the template and reports nothing about it. Like includes, the dialect is resolved from the template's folder, so it is checked once the template is saved (see *Save first* in [[Checking Templates]]). To build a dialect, use the [[Dialector]]; to move a template to another dialect, [[Translating Templates]].
 
 ## Find and replace
 

@@ -11,7 +11,7 @@ divide checks your template on every edit, with its dialect, and tells you what 
 - loops never closed (`[$products]` without `[/$products]`) and closings without an opening (`[/$orders]`);
 - conditions `{?( … )?}` without their `{/?}`, and `{/?}` with nothing to close;
 - tags whose end is missing, which Div would leave as text: `<!--{`, `{=`, `{@`, `{?(`, `(#`, `{#`, `{% `, `{%% `, `[:`, `(( `, `{txt}`, `{strip}`, `<!--|`, `{ignore}`;
-- a `@_DIALECT` that cannot be loaded.
+- a `@_DIALECT` that Div cannot find or cannot decode (Div loads the dialect itself: see [[Editing Templates]]).
 
 **Warnings** (on brown):
 

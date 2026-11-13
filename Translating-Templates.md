@@ -14,7 +14,7 @@ Paths are relative to the project, and an empty dialect means Div's default. Eac
 
 ## Preview, save, open
 
-- **Preview** (Enter) asks Div to translate (`div::translate()`, with the dialect files decoded by Div itself). The result is highlighted in the target dialect.
+- **Preview** (Enter) asks Div to translate (`div::translate()`, with the dialect files decoded by Div's own `jsonDecode()`). The result is highlighted in the target dialect.
 - **Save as...** writes the translation next to the template (`index.erb.tpl` is proposed; **Browse...** chooses another place) and opens it.
 - **Open** puts the translation in a new, unsaved window.
 
