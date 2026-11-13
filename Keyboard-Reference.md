@@ -18,6 +18,8 @@
 | **Alt+F9** | check: Messages window |
 | **Alt+F8** / **Alt+F7** | next / previous error |
 | **Ctrl+T** | data tree ⇄ code |
+| **F1** | help on the active window |
+| **Shift+F1** / **Ctrl+F1** / **Alt+F1** | help index / topic search / previous topic |
 | **Alt+X** / **Ctrl+Q** | exit |
 
 ## Editor
@@ -82,3 +84,12 @@ In dialogs with a path, the **...** / **Browse...** button opens the file dialog
 | Key | Action |
 |---|---|
 | **Enter** / double click | go to the message's place |
+
+## Help window
+
+| Key | Action |
+|---|---|
+| **Tab** / **Shift+Tab** | next / previous cross reference |
+| **Enter** / click | follow it |
+| **Alt+F1** / **Backspace** | previous topic |
+| **Esc** | close |

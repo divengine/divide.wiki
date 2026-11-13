@@ -24,4 +24,6 @@ divide is a full-screen, keyboard-first IDE for [Div](https://github.com/divengi
 3. Then the chapters: [[The Desktop]], [[Editing Templates]], [[Completion]], [[Checking Templates]], [[Rendering]], [[Data Files]], [[Project Window]], [[Dialector]], [[Translating Templates]].
 4. [[Keyboard Reference]] and [[Troubleshooting]] when you need them.
 
+The whole manual is also inside divide: press **F1** (see [[Help]]).
+
 divide is part of [Divengine](https://github.com/divengine). Source code: [divengine/divide](https://github.com/divengine/divide).

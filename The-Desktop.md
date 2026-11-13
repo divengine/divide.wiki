@@ -19,7 +19,7 @@ divide is a Turbo Vision desktop: a menu bar on top, overlapping windows in the 
 | **Tools** | Dialector, Translate a template |
 | **Window** | Project (Ctrl+B), Messages, Tile, Cascade, Zoom, Next, Previous, Close, Close all |
 | **Options** | colour palette, Div engine |
-| **Help** | About |
+| **Help** | Contents, Index (Shift+F1), Topic search (Ctrl+F1), Previous topic (Alt+F1), Using help (F1), About: see [[Help]] |
 
 ## Windows
 
@@ -31,7 +31,7 @@ Every window has a number on its top border (**Alt+1…9** goes to it) and, for 
 - Drag a window by its title, resize it from a bottom corner, click `[■]` to close, `[▲]` to zoom.
 - **Window > Tile** arranges every window in a grid; **Cascade** stacks them.
 
-Kinds of windows: editors (templates, data, any text file), the [[Project Window]], the Output of a render, the Messages window, and the data tree.
+Kinds of windows: editors (templates, data, any text file), the [[Project Window]], the Output of a render, the Messages window, the data tree, the [[Dialector]] and the [[Help]] window.
 
 ## Status line
 
@@ -40,7 +40,7 @@ The left side shows the keys that matter. The right side tells you about the win
 - in a template, `Div` (plus the dialect's name when it is not the default), or the error or warning under the cursor, or the count of problems;
 - in a data file, `JSON ok` or the JSON error with its line and column;
 - in the Output window, which template and data file were rendered, and how long it took;
-- in the project window, its keys.
+- in the project window, the dialector and the help window, their keys.
 
 ## Colours
 

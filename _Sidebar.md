@@ -18,6 +18,7 @@
 **Reference**
 
 * [[Keyboard Reference]]
+* [[Help]]
 * [[Troubleshooting]]
 
 **Links**

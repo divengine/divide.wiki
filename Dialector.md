@@ -61,7 +61,7 @@ The verdict appears below the sections and in each section dialog, and it is upd
 | **Edit section...** | the section dialog (Enter) |
 | **Restore section defaults** | the section back to Div's tags (Del) |
 | **Transform all tags...** | replace a piece of text in every tag at once, e.g. `{` → `{{`. The dialog lists the tags that change before you accept. |
-| **Restore all defaults** | every tag back to Div's |
+| **Restore all defaults** | every tag back to Div's defaults |
 | **Import tags...** | take the tags of another dialect file (decoded by Div's own `jsonDecode()`, single quotes included, so files saved by the web dialector work), or of a PHP file with `define('DIV_TAG_…', '…')` lines. Tags the file does not mention go back to Div's defaults. |
 | **Export as PHP code** | the dialect as PHP `define()` lines, in a new window. Include that file before `div.php` to make the dialect the default one for a whole PHP project. |
 | **Save example template...** | writes the example in your dialect as a template that starts with `@_DIALECT = your.dialect`, and opens it. Your dialect file is saved first. |
