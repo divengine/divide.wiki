@@ -1,6 +1,8 @@
 # Getting Started
 
-A five-minute tour with a tiny shop. Create this layout (or use your own templates):
+A five-minute tour with a tiny shop. The repository ships it ready in
+[`examples/shop`](https://github.com/divengine/divide/tree/main/examples/shop)
+(`divide examples/shop`); its layout, simplified:
 
 ```
 shop/
@@ -40,7 +42,7 @@ shop/
 ## 1. Open the project
 
 ```bash
-cd shop && divide
+divide examples/shop
 ```
 
 The project window opens on the left. Move with the arrows, press **Enter** on `index.tpl`: it opens beside the tree. **F6** cycles windows, **Alt+1…9** jumps to a window by number, **F5** zooms.
