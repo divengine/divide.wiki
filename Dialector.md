@@ -14,6 +14,8 @@ A Div dialect changes the tags of the language: `{$name}` can become `<%$name%>`
 
 The dialector is a view of the `.dialect` file, like the data tree is of a JSON file. **F2** saves the file, **Ctrl+Z / Ctrl+Y** undo and redo, and closing the file closes the dialector. The file keeps only the tags that differ from Div's defaults, as standard JSON.
 
+Div reads the file: the dialector decodes it with Div's own `jsonDecode()`, as Div does when a template loads the dialect, so single quotes and unquoted keys work. If Div cannot decode it, the title says `[invalid JSON]` and the verdict box gives Div's reason; fix it in the code. Before the first change, if the file has something that standard JSON would lose (comments, single quotes, keys that are not Div tags), the dialector asks before rewriting it. Without Div, divide reads the file itself.
+
 ## The window
 
 - **Left: the sections of the language.** The sections are Replacements, Modifiers, Multiple modifiers, Template variables, Loops and iterations, Conditions, Includes and locations, Formats and formulas, Aggregate functions, Blocks, Capsules and sub-parsers, and Special characters. Each row says how many of its tags you changed (`4/11`) and carries a mark:
@@ -22,6 +24,8 @@ The dialector is a view of the `.dialect` file, like the data tree is of a JSON 
   - `≠`: Div reads this section back differently from what you wrote (see below).
 - **Right: the preview.** An example template that uses every construct, written in your dialect and highlighted by divide in your dialect. The tags of the selected section are marked. Moving through the sections scrolls the preview to them.
 - **Below the sections:** what the section is about, and Div's verdict.
+
+Lines divide the window into these three boxes and the preview. The panels use the editor's colours; the selected section is marked like its tags in the preview.
 
 ## Editing a section
 
