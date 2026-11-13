@@ -12,6 +12,8 @@
 * [[Rendering]]
 * [[Data Files]]
 * [[Project Window]]
+* [[Dialector]]
+* [[Translating Templates]]
 
 **Reference**
 

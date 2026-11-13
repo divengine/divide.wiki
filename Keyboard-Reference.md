@@ -5,7 +5,7 @@
 | Key | Action |
 |---|---|
 | **F10** | menu bar (opens the first menu) |
-| **Alt+letter** | open that menu (Alt+F, Alt+E, Alt+S, Alt+R, Alt+W, Alt+O, Alt+H) |
+| **Alt+letter** | open that menu (Alt+F, Alt+E, Alt+S, Alt+R, Alt+T, Alt+W, Alt+O, Alt+H) |
 | **F2** / **Ctrl+S** | save |
 | **F3** | open a file |
 | **Alt+F3** / **Ctrl+W** | close the window |
@@ -63,6 +63,19 @@
 | **Ctrl+↑ / Ctrl+↓** | move item |
 | **Ctrl+Z / Ctrl+Y** | undo / redo |
 | **F2** | save |
+
+## Dialector
+
+| Key | Action |
+|---|---|
+| **↑ ↓** | choose a section (the preview follows) |
+| **Enter** / double click | edit the section |
+| **Del** | section back to Div's defaults |
+| **Ctrl+Z / Ctrl+Y** | undo / redo |
+| **Alt+F10** / **Shift+F10** | local menu: transform, import, export, example, translate |
+| **F2** | save the dialect file |
+
+In dialogs with a path, the **...** / **Browse...** button opens the file dialog.
 
 ## Messages window
 

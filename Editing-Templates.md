@@ -8,7 +8,7 @@ Every construct of the language has its own colour: replacements and their modif
 
 ### Dialects
 
-Div lets a template change its tags with `@_DIALECT = file.dialect`. divide reads the same property, loads the dialect and highlights, checks and completes with **your** tags. The status line shows the dialect's name; if the dialect file cannot be read, the problem is reported like any other error.
+Div lets a template change its tags with `@_DIALECT = file.dialect`. divide reads the same property, loads the dialect and highlights, checks and completes with **your** tags. The status line shows the dialect's name; if the dialect file cannot be read, the problem is reported like any other error. To build a dialect, use the [[Dialector]]; to move a template to another dialect, [[Translating Templates]].
 
 ## Find and replace
 

@@ -6,7 +6,7 @@ divide is a Turbo Vision desktop: a menu bar on top, overlapping windows in the 
 
 ## Menus
 
-**F10** opens the first menu, **Alt + the red letter** opens a menu directly (Alt+F File, Alt+R Run, Alt+W Window…). Inside a menu, the arrows move, the red letter or **Enter** chooses, **Esc** closes. The mouse works too.
+**F10** opens the first menu, **Alt + the red letter** opens a menu directly (Alt+F File, Alt+R Run, Alt+T Tools, Alt+W Window…). Inside a menu, the arrows move, the red letter or **Enter** chooses, **Esc** closes. The mouse works too.
 
 ![the Run menu](images/menu-run.png)
 
@@ -16,6 +16,7 @@ divide is a Turbo Vision desktop: a menu bar on top, overlapping windows in the 
 | **Edit** | Undo, Redo, Cut, Copy, Paste, Select all, Complete (Ctrl+Space) |
 | **Search** | Find, Replace, Search again, Go to line, Go to included template, Previous / Next error |
 | **Run** | Render (Ctrl+F9), Check (Alt+F9), Output, Data file, Edit data, Data tree (Ctrl+T) |
+| **Tools** | Dialector, Translate a template |
 | **Window** | Project (Ctrl+B), Messages, Tile, Cascade, Zoom, Next, Previous, Close, Close all |
 | **Options** | colour palette, Div engine |
 | **Help** | About |

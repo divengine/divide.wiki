@@ -13,6 +13,7 @@ divide is a full-screen, keyboard-first IDE for [Div](https://github.com/divengi
 - **Completion from your data.** Type `{$` and pick from the keys of `page.json`; inside `[$products]` you get the fields of a product, the item name and Div's `_index`, `_is_last`… Type `[$` and the loop is closed for you.
 - **The real engine, not an imitation.** Ctrl+F9 renders through PHP and Div with your unsaved edits; includes are resolved by Div's own `getTplPath()`; data is decoded by Div's own `jsonDecode()`.
 - **Data as code or as a tree.** Div JSON (references, comments, single quotes) is highlighted and validated; Ctrl+T turns the same buffer into a tree you can edit with dialogs.
+- **Your own dialects, with an assistant.** The [[Dialector]] builds a Div dialect section by section, with a live preview and Div's verdict on every change. A wizard translates templates from one dialect to another with Div's own translator.
 - **A project window that does things.** Create, rename and delete files and folders without leaving the IDE.
 - **Runs anywhere there is a terminal**: over SSH, inside tmux, on the server where the templates live.
 
@@ -20,7 +21,7 @@ divide is a full-screen, keyboard-first IDE for [Div](https://github.com/divengi
 
 1. [[Installation]]: Python, PHP and Div.
 2. [[Getting Started]]: a five-minute tour.
-3. Then the chapters: [[The Desktop]], [[Editing Templates]], [[Completion]], [[Checking Templates]], [[Rendering]], [[Data Files]], [[Project Window]].
+3. Then the chapters: [[The Desktop]], [[Editing Templates]], [[Completion]], [[Checking Templates]], [[Rendering]], [[Data Files]], [[Project Window]], [[Dialector]], [[Translating Templates]].
 4. [[Keyboard Reference]] and [[Troubleshooting]] when you need them.
 
 divide is part of [Divengine](https://github.com/divengine). Source code: [divengine/divide](https://github.com/divengine/divide).
